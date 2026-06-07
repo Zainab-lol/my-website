@@ -1,0 +1,346 @@
+/* === VARIABLES === */
+:root {
+    --bg-color: #c1a9f2;
+    --text-color: #7636b0;
+    --card-bg: #d6b7f1;
+    --accent-color: #ac9af2;
+}
+
+[data-theme="dark"] {
+    --bg-color: #8b72be;
+    --text-color: #ffffff;
+    --card-bg: #a49ddc;
+    --accent-color: #acace6;
+}
+
+/* === GLOBAL === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* === SECTIONS === */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* === HERO === */
+/* === HERO === */
+#hero {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.welcome-card {
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 0 auto;
+    position: relative;  /* needed for the pic positioning */
+    overflow: visible;
+    padding-top: 90px;
+}
+
+.cool-girl-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #9F82CE;  
+    position: absolute;  /* takes it out of normal flow */
+    top: -75px;          /* pulls it up outside the card */
+    left: 50%;           /* centers it */
+    transform: translateX(-50%);/* adds a nice purple ring */
+}
+
+.welcome-card h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.role {
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 12px;
+    color: #9F82CE;
+}
+
+.welcome-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+/* === BUTTONS === */
+button {
+    background-color: #9F82CE;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #63569F;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #9F82CE;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #63569F;
+}
+
+/* === DARK MODE TOGGLE === */
+.toggle-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--card-bg);
+    color: var(--accent-color);
+    border: 2px solid var(--accent-color);
+    font-size: 22px;
+    cursor: pointer;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+    transform: scale(1.1) rotate(15deg);
+    background-color: var(--accent-color);
+    color: white;
+}
+
+/* === NAV === */
+nav {
+    position: sticky;    /* stays at top when you scroll */
+    top: 0;
+    background-color: var(--card-bg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    z-index: 999;
+}
+
+.nav-logo {
+    font-weight: bold;
+    font-size: 20px;
+    color: var(--text-color);
+}
+
+.nav-links {
+    list-style: none;    /* removes bullet points */
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #63569F;
+}
+
+.nav-logo-pic{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;   /* circle — looks nice in navbars */
+    object-fit: cover;
+    vertical-align: middle;  /* lines it up with the text */
+    margin-right: 8px;
+}
+
+/* === SKILLS === */
+#skills h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+#skills p {
+    margin-bottom: 30px;
+}
+
+.skills-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.skill-category {
+    margin-bottom: 30px;
+}
+
+.skill-category h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.skill-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.skill-card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    width: 90px;
+    text-align: center;
+    font-size: 14px;
+    transition: transform 0.2s ease;
+}
+
+.skill-card i {
+    font-size: 30px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);  /* lifts up on hover */
+}
+
+/* === PROJECTS === */
+#projects h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+#projects > p {
+    margin-bottom: 30px;
+}
+
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* THE FLIP CARD */
+.flip-card {
+    width: 160px;
+    height: 240px;
+    perspective: 1000px;  /* gives the 3D depth effect */
+}
+
+.flip-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s ease;  /* controls flip speed */
+}
+
+/* FLIP ON HOVER */
+.flip-card:hover .flip-inner {
+    transform: rotateY(180deg);
+}
+
+/* FRONT AND BACK SHARED STYLES */
+.flip-front, .flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    backface-visibility: hidden;  /* hides the back when facing away */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+/* FRONT */
+.flip-front {
+    background-color: var(--card-bg);
+}
+
+.flip-front i {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+
+.flip-front h3 {
+    font-size: 15px;   /* add this line */
+}
+
+/* BACK */
+.flip-back {
+    background-color: #9F82CE;
+    color: white;
+    transform: rotateY(180deg);  /* starts flipped so it's hidden */
+}
+
+.flip-back h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.flip-back p {
+    font-size: 11px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.project-tags {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.tag {
+    background-color: white;
+    color: #9F82CE;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+}
