@@ -1,1 +1,2 @@
-i made a lil website to try and experiment with web design so here it is!!1
+# My Website
+for this project i decided to experiment with ***HTML , CSS and JavaScript*** and made a lil website 
